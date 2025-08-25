@@ -1,0 +1,12 @@
+.logo{
+    height:  50px;
+    width: 75px;
+}
+.landing{
+    height: 500px;
+    width: 800px;
+}
+.head{
+    display: flex;
+    justify-content: space-between;
+}
